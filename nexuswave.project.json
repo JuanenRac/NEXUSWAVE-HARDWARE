@@ -12,6 +12,8 @@
   ],
   "deployment_target": "No board designed yet",
   "maturity": "scaffolding",
+  "evidence": "none",
+  "hardware_bound": true,
   "family": "Hardware",
   "parent": null,
   "native_version": "0.0.1",
