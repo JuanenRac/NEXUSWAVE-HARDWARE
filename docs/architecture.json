@@ -1,0 +1,14 @@
+{
+  "inputs": [
+    "Design inputs"
+  ],
+  "repository": "NEXUSWAVE-HARDWARE",
+  "modules": [
+    "Electronics",
+    "Mechanics",
+    "Validation records"
+  ],
+  "outputs": [
+    "Future board designs"
+  ]
+}
