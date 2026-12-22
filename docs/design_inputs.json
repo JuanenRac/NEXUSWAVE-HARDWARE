@@ -3,20 +3,55 @@
     {
       "item": "Controller board",
       "status": "candidate",
-      "note": "ESP32-P4 based board for the first node"
+      "note": "Waveshare ESP32-P4-ETH or its PoE variant, for the first audio node; the exact revision has to be checked"
     },
     {
       "item": "Audio converter",
       "status": "candidate",
-      "note": "To be chosen after measurements"
+      "note": "ES9038Q2M; to be confirmed by measurements on the real module"
     },
     {
-      "item": "MPX output level and connector",
+      "item": "Screen board",
+      "status": "candidate",
+      "note": "Guition JC1060P470C (ESP32-P4, 7 inch), the target of the screen firmware; not tried on the board"
+    },
+    {
+      "item": "Power supply",
+      "status": "candidate",
+      "note": "5 V input with local regulation; not dimensioned"
+    },
+    {
+      "item": "Power domains",
+      "status": "undecided",
+      "note": "Separate digital, analog, clock and converter rails as needed"
+    },
+    {
+      "item": "Digital audio interface to the converter",
       "status": "undecided",
       "note": ""
     },
     {
+      "item": "Reconstruction filter and output buffer",
+      "status": "undecided",
+      "note": ""
+    },
+    {
+      "item": "MPX output level and connector",
+      "status": "undecided",
+      "note": "Waits for the inputs of the target transmitters"
+    },
+    {
       "item": "Sample rate and clock",
+      "status": "undecided",
+      "note": "Converter, processor and pilot or RDS generation need one deterministic clock"
+    },
+    {
+      "item": "Protection and isolation",
+      "status": "undecided",
+      "note": ""
+    },
+    {
+      "item": "Thermal and enclosure",
       "status": "undecided",
       "note": ""
     },
