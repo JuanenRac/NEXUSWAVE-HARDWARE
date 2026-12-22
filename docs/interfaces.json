@@ -1,0 +1,88 @@
+{
+  "interfaces": [
+    {
+      "name": "MPX output",
+      "status": "undecided",
+      "direction": "output",
+      "nominal_level": null,
+      "maximum_level": null,
+      "impedance": null,
+      "balanced": null,
+      "connector": null,
+      "pinout": null,
+      "protection": null,
+      "ground_reference": null,
+      "adjustment": null
+    },
+    {
+      "name": "Network",
+      "status": "undecided",
+      "direction": "both",
+      "nominal_level": null,
+      "maximum_level": null,
+      "impedance": null,
+      "balanced": null,
+      "connector": null,
+      "pinout": null,
+      "protection": null,
+      "ground_reference": null,
+      "adjustment": null
+    },
+    {
+      "name": "Power input",
+      "status": "undecided",
+      "direction": "input",
+      "nominal_level": null,
+      "maximum_level": null,
+      "impedance": null,
+      "balanced": null,
+      "connector": null,
+      "pinout": null,
+      "protection": null,
+      "ground_reference": null,
+      "adjustment": null
+    },
+    {
+      "name": "Service and programming",
+      "status": "undecided",
+      "direction": "both",
+      "nominal_level": null,
+      "maximum_level": null,
+      "impedance": null,
+      "balanced": null,
+      "connector": null,
+      "pinout": null,
+      "protection": null,
+      "ground_reference": null,
+      "adjustment": null
+    },
+    {
+      "name": "Synchronisation reference",
+      "status": "undecided",
+      "direction": "input",
+      "nominal_level": null,
+      "maximum_level": null,
+      "impedance": null,
+      "balanced": null,
+      "connector": null,
+      "pinout": null,
+      "protection": null,
+      "ground_reference": null,
+      "adjustment": null
+    },
+    {
+      "name": "RF sample",
+      "status": "undecided",
+      "direction": "input",
+      "nominal_level": null,
+      "maximum_level": null,
+      "impedance": null,
+      "balanced": null,
+      "connector": null,
+      "pinout": null,
+      "protection": null,
+      "ground_reference": null,
+      "adjustment": null
+    }
+  ]
+}

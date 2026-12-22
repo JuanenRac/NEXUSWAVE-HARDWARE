@@ -1,0 +1,74 @@
+{
+  "tests": [
+    {
+      "id": "power",
+      "test": "Consumption of every rail",
+      "criterion": null,
+      "result": "not run",
+      "measurements": []
+    },
+    {
+      "id": "brownout",
+      "test": "Start and brownout",
+      "criterion": null,
+      "result": "not run",
+      "measurements": []
+    },
+    {
+      "id": "network",
+      "test": "Sustained network traffic and reconnection",
+      "criterion": null,
+      "result": "not run",
+      "measurements": []
+    },
+    {
+      "id": "buffering",
+      "test": "Jitter, buffer and latency",
+      "criterion": null,
+      "result": "not run",
+      "measurements": []
+    },
+    {
+      "id": "converter",
+      "test": "Spectrum, noise, distortion, response and level of the converter",
+      "criterion": null,
+      "result": "not run",
+      "measurements": []
+    },
+    {
+      "id": "mpx",
+      "test": "Pilot, subcarrier, baseband, equivalent deviation and spurious signals",
+      "criterion": null,
+      "result": "not run",
+      "measurements": []
+    },
+    {
+      "id": "rds",
+      "test": "Synchronisation and decoding of RDS",
+      "criterion": null,
+      "result": "not run",
+      "measurements": []
+    },
+    {
+      "id": "emc",
+      "test": "Electromagnetic compatibility and discharges",
+      "criterion": null,
+      "result": "not run",
+      "measurements": []
+    },
+    {
+      "id": "thermal",
+      "test": "Long thermal run",
+      "criterion": null,
+      "result": "not run",
+      "measurements": []
+    },
+    {
+      "id": "faults",
+      "test": "Recovery from faults",
+      "criterion": null,
+      "result": "not run",
+      "measurements": []
+    }
+  ]
+}
