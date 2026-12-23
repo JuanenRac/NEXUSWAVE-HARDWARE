@@ -25,6 +25,11 @@ def _repeated(entries: list[dict], key: str) -> list[str]:
     return sorted({str(name) for name in names if names.count(name) > 1})
 
 
+def _blank(value: object) -> bool:
+    """Nothing stated: null or text without characters. False and zero are values."""
+    return value is None or (isinstance(value, str) and not value.strip())
+
+
 def check(data: dict) -> list[str]:
     """An approved item needs a record that says why."""
     problems = []
@@ -49,7 +54,7 @@ def check_interfaces(data: dict) -> list[str]:
         if entry.get("status") not in STATUSES:
             problems.append(f"{name}: unknown status")
         if entry.get("status") == "approved":
-            problems += [f"{name}: approved without {field}" for field in (*INTERFACE_FIELDS, "record") if entry.get(field) is None]
+            problems += [f"{name}: approved without {field}" for field in (*INTERFACE_FIELDS, "record") if _blank(entry.get(field))]
     return problems if entries else ["no interfaces"]
 
 
@@ -59,7 +64,7 @@ def check_measurements(data: dict) -> list[str]:
     problems = [f"{name}: listed twice" for name in _repeated(entries, "id")]
     for entry in entries:
         name = entry.get("id")
-        problems += [f"{name}: {field} is missing" for field in MEASUREMENT_FIELDS if entry.get(field) in (None, "")]
+        problems += [f"{name}: {field} is missing" for field in MEASUREMENT_FIELDS if _blank(entry.get(field))]
         if entry.get("kind") not in KINDS:
             problems.append(f"{name}: unknown kind")
     return problems

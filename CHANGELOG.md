@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Fixed: an approved interface was accepted with empty text in a field or in its record, and a measurement with only spaces in a field; both count as not stated.
+- Tests of every refusal of the design checks and of what the command prints.
 - Design inputs: the candidate parts and the open points are listed in full; an item cannot appear twice.
 - Lists of the external interfaces (`docs/interfaces.json`), the bench tests (`docs/bench_tests.json`) and the measurement records (`docs/measurements.json`), with checks: an approved interface has no unknown field and a bench result needs a written criterion and measured records, never simulated ones. Nothing has been measured.
 - The project manifest states its level of evidence (`evidence`: `none`, nothing has been shown to work on a bench or in use) and whether the repository depends on hardware (`hardware_bound`: `true`).
