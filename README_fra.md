@@ -31,13 +31,13 @@ CERN-OHL-S-2.0 - see LICENSE
 
 ---
 
-**Où en est le projet :** la version 0.0.1 est une ébauche. Il existe une structure minimale avec ses tests ; les fonctions décrites ci-dessous sont prévues. Rien n'a été essayé sur du matériel réel.
+**Où en est le projet :** version 0.0.1. Au-delà de l'ébauche, il y a de premières pièces qui fonctionnent, essayées seulement avec des tests automatiques sur PC ; les autres fonctions décrites ci-dessous sont prévues. Rien n'a été essayé sur du matériel réel.
 
 ## Vue d'ensemble
 
 NEXUSWAVE est une plateforme modulaire de nœuds, de sous-systèmes et d'outils pour générer, traiter, distribuer, surveiller et contrôler la radiodiffusion FM analogique. Elle travaille en MPX bande de base ; elle ne génère ni n'amplifie de RF.
 
-Schémas, cartes, données de référence et chaîne MPX analogique. Aucune carte n'est conçue, aucune nomenclature n'est approuvée et l'outil de conception n'est pas choisi.
+Schémas, cartes, données de référence et chaîne MPX analogique. Aucune carte n'est conçue, aucune nomenclature n'est approuvée et l'outil de conception n'est pas choisi. Il tient des listes vérifiées des interfaces externes, des essais au banc et des relevés de mesure.
 
 ## État du projet
 
@@ -45,8 +45,8 @@ Schémas, cartes, données de référence et chaîne MPX analogique. Aucune cart
 
 | Domaine | État | Signification |
 |---|---|---|
-| Logiciel | 🟠 | Ébauche minimale ; les fonctions prévues ne sont pas écrites. |
-| Tests | 🟠 | Les tests ne couvrent que l'ébauche. |
+| Logiciel | 🟠 | Écrit en partie : les premières pièces existent ; les autres fonctions prévues ne sont pas écrites. |
+| Tests | 🟠 | Tests automatiques sur PC avec des données inventées ; aucun matériel réel. |
 | Matériel | 🔴 | Rien n'a tourné sur du matériel réel. |
 | Documentation | 🟠 | Huit README et premières notes ; elle grandira avec le code. |
 
