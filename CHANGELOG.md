@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- README in eight languages brought up to date with what is on `main`, generated from NEXUSWAVE-DOCS.
+
 - Fixed: an approved interface was accepted with empty text in a field or in its record, and a measurement with only spaces in a field; both count as not stated.
 - Tests of every refusal of the design checks and of what the command prints.
 - Design inputs: the candidate parts and the open points are listed in full; an item cannot appear twice.
