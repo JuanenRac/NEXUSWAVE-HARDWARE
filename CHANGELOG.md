@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- CI: a push starts the workflows only on `main`, so a pull request is no longer checked twice.
 - CodeQL workflow: newer pinned version of the CodeQL action.
 - The project manifest and the texts of the README files (eight languages) describe what the repository does today in place of calling it a skeleton.
 - README (eight languages): the quick facts give the number of automated tests. The list of repositories includes NEXUSWAVE-IOS.
