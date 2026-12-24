@@ -18,5 +18,5 @@
   "parent": null,
   "native_version": "0.0.1",
   "build": "python -m unittest discover -s tests",
-  "notes": "Repository skeleton. Nothing has been tried on real hardware."
+  "notes": "Checked lists of external interfaces, bench tests and measurement records. No board has been designed, no parts list is approved and the design tool is not chosen. Nothing has been tried on real hardware."
 }

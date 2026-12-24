@@ -31,7 +31,7 @@ CERN-OHL-S-2.0 - see LICENSE
 
 ---
 
-**Where it stands:** version 0.0.1. Beyond the skeleton there are first working pieces, tried only with automated tests on a PC; the rest of the features below are planned. Nothing has been tried on real hardware.
+**Where it stands:** version 0.0.1. So far there are first working pieces, tried only with automated tests on a PC; the rest of the features below are planned. Nothing has been tried on real hardware.
 
 | | |
 |---|---|
