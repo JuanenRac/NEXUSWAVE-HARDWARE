@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Shared project tool: `ctest` runs with `--no-tests=error`, so a test build that registers no test fails instead of passing.
+- The changelog is no longer merged with `merge=union`, which left entries repeated or in the wrong section.
 - CI: a push starts the workflows only on `main`, so a pull request is no longer checked twice.
 - CodeQL workflow: newer pinned version of the CodeQL action.
 - The project manifest and the texts of the README files (eight languages) describe what the repository does today in place of calling it a skeleton.
